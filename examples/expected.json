@@ -1,0 +1,25 @@
+{
+  "active": "B",
+  "runs": [
+    {
+      "kind": "preview",
+      "recipe": "B",
+      "margin": 7
+    },
+    {
+      "kind": "order",
+      "recipe": "A",
+      "margin": 4
+    },
+    {
+      "kind": "order",
+      "recipe": "B",
+      "margin": 7
+    },
+    {
+      "kind": "order",
+      "recipe": "A",
+      "margin": 4
+    }
+  ]
+}

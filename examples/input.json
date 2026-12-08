@@ -1,0 +1,30 @@
+{
+  "active": "A",
+  "recipes": {
+    "A": {
+      "margin": 4
+    },
+    "B": {
+      "margin": 7
+    }
+  },
+  "events": [
+    {
+      "preview": "B"
+    },
+    {
+      "order": {}
+    },
+    {
+      "activate": "B"
+    },
+    {
+      "order": {}
+    },
+    {
+      "order": {
+        "recipe": "A"
+      }
+    }
+  ]
+}
